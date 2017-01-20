@@ -1,0 +1,20 @@
+Welcome to the UE4PyhtonBridge wiki!
+
+I created this project as a follow-up to the https://github.com/orig74/UE4PyServer. I decided that it is better way to not use a plugin since I am not truly extending the capabilities of the editor. I am only extending the runtime environment. So the process of intalation includs adding an new Actor to the Unreal engine (PyServer Tick Actor) and this actor is responsible for loading the python enviroment.
+  
+## requirements:
+- python3.x
+
+## installation:
+run:
+
+> set_path.py --entry_point ENTRY_POINT --entry_path ENTRY_PATH --project_path PROJECT_PATH --ue4path UE4PATH
+
+ENTRY_POINT - sets the module where main_loop function exists if the entry_point file does not exists it is created with the functions main_loop and kill please look at the demos/minimal/minimal.py file to see how the entry_point file should look like
+
+ENTRY_PATH - a path where the entry_point file exists
+
+PROJECT_PATH - path to unreal engine project path
+
+UE4PATH - path to the unreal engine
+
