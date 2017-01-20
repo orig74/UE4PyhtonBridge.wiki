@@ -35,7 +35,7 @@ When pressing play the main_loop function in the entry_point file will be called
 ##Download baked game:
 you can download the game from this location:
 
-https://media.githubusercontent.com/media/orig74/wiki_data/master/ue4_large_files/unreal_testbridge.tgz
+[demo game](https://media.githubusercontent.com/media/orig74/wiki_data/master/ue4_large_files/unreal_testbridge.tgz)
 
 you will need to set up the path for this game.
  
