@@ -18,3 +18,18 @@ PROJECT_PATH - path to unreal engine project path
 
 UE4PATH - path to the unreal engine
 
+
+> run python3 ./build.py
+
+This will rebuild your unreal engine project
+
+next open your unreal project in the unreal engine editor.
+
+Add the PyServer Tick Actor to the viewport Window.
+
+That's it.
+
+When pressing play the main_loop function in the entry_point file will be called.
+ 
+ 
+
