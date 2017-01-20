@@ -1,6 +1,6 @@
 Welcome to the UE4PyhtonBridge wiki!
 
-I created this project as a follow-up to the https://github.com/orig74/UE4PyServer. I decided that it is better way to not use a plugin since I am not truly extending the capabilities of the editor. I am only extending the runtime environment. So the process of intalation includs adding an new Actor to the Unreal engine (PyServer Tick Actor) and this actor is responsible for loading the python enviroment.
+I created this project as a redesign of the https://github.com/orig74/UE4PyServer project. I decided that it is a better way not to use the plugin mechanism since I am not truly extending the capabilities of the editor. I am only extending the runtime environment. So the process of installation includes adding a new Actor to the Unreal engine (PyServer Tick Actor), and this actor is responsible for loading the python environment.
   
 ## requirements:
 - python3.x
