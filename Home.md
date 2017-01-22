@@ -22,7 +22,9 @@ for example for the track_test:
 
 > python set_path.py --project_path /project_files/my_unreal_project --ue4path=/usr/local/UnrealEngine/ --entry_point=track_test --entry_path=demos/track_test/
 
-> run python3 ./build.py
+run:
+
+> python3 ./build.py
 
 This will rebuild your unreal engine project
 
