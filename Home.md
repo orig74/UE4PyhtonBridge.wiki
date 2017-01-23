@@ -38,10 +38,20 @@ When pressing play the main_loop function in the entry_point file will be called
  
 
 ##Download baked game:
+This is a self-contained demo of the bridge for linux64 distros. 
 you can download the game from this location:
 
 [demo game](https://mega.nz/#!5RgnUQxZ!cxxoTsUHPNhBrKOn8hMQidso5G8ix7eKNT45u_7IalA)
 
-you will need to set up the path for this game.
+After download:
+
+> tar xvzf UE4PythonBridge_demo.tgz
+
+> cd UE4PyhtonBridge_demo
+
+> ./run.sh
+
+
+
  
 
