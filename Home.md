@@ -20,11 +20,13 @@ UE4PATH - path to the unreal engine
 
 for example for the track_test:
 
-> python set_path.py --project_path /project_files/my_unreal_project --ue4path=/usr/local/UnrealEngine/ --entry_point=track_test --entry_path=demos/track_test/
+    python set_path.py --project_path /project_files/my_unreal_project --ue4path=/usr/local/UnrealEngine/ --entry_point=track_test --entry_path=demos/track_test/
 
 run:
 
-> python3 ./build.py
+    cd /project_files/my_unreal_project
+    ./build.sh
+    ./run.sh
 
 This will rebuild your unreal engine project
 
