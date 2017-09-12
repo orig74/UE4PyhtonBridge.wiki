@@ -39,7 +39,7 @@ That's it.
 When pressing play the main_loop function in the entry_point file will be called.
  
 
-##Download baked game:
+##  Download baked game:
 This is a self-contained demo of the bridge for linux64 distros. 
 you can download the game from this location:
 
