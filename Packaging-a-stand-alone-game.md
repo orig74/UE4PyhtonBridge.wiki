@@ -8,3 +8,4 @@ choose a directory or (probably what you want) create a new one.
 
 Click Open
 
+Sit back and relax, It's going to take some time
