@@ -1,6 +1,6 @@
 This Page will explain how to package a stand-alone game to work with the bridge.
 
-
+### Baking
 In the Unreal Engine Editor:
 
 File -> Package Project -> Linux
@@ -41,4 +41,11 @@ LastGPUBenchmarkMultiplier=1.000000
 bUseDesktopResolutionForFullscreen=False
 ```
 
+### testing
+You can test the baked game using the DroneSimLab framework using the px4_gazebo demo. for example, this is how I tested it (out2 is my baked game directory mentioned earlier):
+
+```
+cd demos/px4_gazebo
+GAME_PATH=/project_files/testprj7_14_4/out2/LinuxNoEditor/ PACKED_NAME=testprj7_14_4 ./runtmux_game_docker.sh
+```
 
