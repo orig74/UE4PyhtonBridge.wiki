@@ -2,6 +2,11 @@ This Page will explain how to package a stand-alone game to work with the bridge
 
 ### Baking
 In the Unreal Engine Editor:
+File -> Package Project -> supported platforms
+
+disable all platforms besides Linux
+
+then:
 
 File -> Package Project -> Linux
 choose a directory or (probably what you want) create a new one.
