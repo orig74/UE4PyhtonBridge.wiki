@@ -56,3 +56,9 @@ cd demos/px4_gazebo
 GAME_PATH=/project_files/testprj7_14_4/out2/LinuxNoEditor/ PACKED_NAME=testprj7_14_4 ./runtmux_game_docker.sh
 ```
 
+### some issues with packing with Linux
+I was getting this warning in the log file for some of my static meshes:
+```
+Warning: Adjacency information not built for static mesh with a material that requires it. Using default material instead.
+```
+To solve this issues for each static mesh I opened the blueprint of the relevant material and change in the material node from "flat tesselation" to "no tesselation"
