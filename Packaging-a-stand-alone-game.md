@@ -57,8 +57,19 @@ GAME_PATH=/project_files/testprj7_14_4/out2/LinuxNoEditor/ PACKED_NAME=testprj7_
 ```
 
 ### some issues with packing with Linux
-I was getting this warning in the log file for some of my static meshes:
+1. I was getting this warning in the log file for some of my static meshes:
 ```
 Warning: Adjacency information not built for static mesh with a material that requires it. Using default material instead.
 ```
 To solve this issues for each static mesh I opened the blueprint of the relevant material and change in the material node from "flat tesselation" to "no tesselation"
+
+2. after compiling in shipping mode getting:
+```
+chmod: cannot access 'Oceantest1/Binaries/Linux/Oceantest1': No such file or directory
+```
+solved it by creating a symbolic link:
+```
+cd Oceantest1/Binaries/Linux/
+ln -s Oceantest1-Linux-Shipping Oceantest1
+```
+```
